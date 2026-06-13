@@ -29,4 +29,12 @@ Thumbs.db
 music/
 lyrics/
 assets/
+
+# 项目文档、答辩材料、打包产物 — 不纳入版本控制
 文件/
+Python技术开发-0009-3组/
+Python技术开发-0009-3组.zip
+*.doc
+*.docx
+*.pptx
+*.zip
